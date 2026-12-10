@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; background: #000; color: #eee; font-family: system-ui, sans-serif; }
+main { position: fixed; inset: 0; }
+.viewer { position: absolute; inset: 0; }
+.picker {
+  position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%);
+  display: flex; gap: 8px; padding: 8px; border-radius: 8px; background: rgba(0, 0, 0, 0.6);
+}
+.picker button, .picker select { font-size: 16px; padding: 4px 10px; }
+.message { padding: 24px; }

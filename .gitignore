@@ -1,0 +1,9 @@
+work/
+site/
+node_modules/
+.next/
+out/
+__pycache__/
+.pytest_cache/
+.DS_Store
+web/public/site
